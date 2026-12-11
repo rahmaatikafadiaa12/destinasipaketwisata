@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Destinasi Wisata By Rahma</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container px-4 px-lg-5">
+      <a class="navbar-brand" href="#!">Destinasi Wisata By Rahma</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4">
+          <li class="nav-item"><a class="nav-link active" href="#!">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#!">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button"
+              data-bs-toggle="dropdown">Pesan</a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#!">All Products</a></li>
+              <li><hr class="dropdown-divider" /></li>
+              <li><a class="dropdown-item" href="#!">Popular Items</a></li>
+              <li><a class="dropdown-item" href="#!">New Arrivals</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <button class="btn btn-outline-dark" type="button" id="btnTampilForm">
+            <i class="bi-cart-fill me-1"></i>
+            Pesan
+            <span class="badge bg-dark text-white ms-1 rounded-pill">0</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Product Section -->
+  <section class="py-5">
+    <div class="container px-4 px-lg-5 my-5">
+      <div class="row gx-4 gx-lg-5 align-items-center">
+        <div class="col-md-6"><img class="card-img-top mb-5 mb-md-0" src="Paket Wisata Danau Toba.webp" alt="Danau Toba" /></div>
+        <div class="col-md-6">
+          <h1 class="display-5 fw-bolder">Paket Wisata Danau Toba</h1>
+          <div class="fs-5 mb-5">
+            <span class="text-decoration-line-through text-muted">Rp 1.500.000</span>
+            <span>Rp 1.200.000</span>
+          </div>
+          <p class="lead">Dapatkan diskon awal bulan!</p>
+          <button class="btn btn-outline-dark flex-shrink-0" id="btnTampilForm2">
+            <i class="bi-cart-fill me-1"></i>
+            Pesan Sekarang
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Pemesanan -->
+  <div id="formContainer" class="card p-4 shadow mx-auto my-5" style="max-width: 500px; display:none;">
+    <h4 class="text-center mb-3">Form Pemesanan</h4>
+    <form id="formPesanan">
+      <div class="mb-3">
+        <label for="produk" class="form-label">Pilih Produk</label>
+        <select class="form-select" id="produk" required>
+          <option value="">-- Pilih Produk --</option>
+          <option value="danau-toba">Paket Wisata Danau Toba</option>
+          <option value="dieng-sikidang">Paket Wisata Dieng Kawah Sikidang</option>
+          <option value="borobudur">Paket Wisata Candi Borobudur</option>
+          <option value="bromo">Paket Wisata Bromo</option>
+          <option value="pandawa-bali">Paket Wisata Pantai Pandawa Bali</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="jumlah" class="form-label">Jumlah</label>
+        <input type="number" class="form-control" id="jumlah" min="1" value="1" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="catatan" class="form-label">Catatan</label>
+        <textarea class="form-control" id="catatan" rows="3" placeholder="Tulis catatan tambahan (jika ada)"></textarea>
+      </div>
+
+      <div class="text-center">
+        <button type="submit" id="btnPesan" class="btn btn-primary px-4" disabled>Pesan Sekarang</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Related Items Section -->
+  <section class="py-5 bg-light">
+    <div class="container px-4 px-lg-5 mt-5">
+      <h2 class="fw-bolder mb-4">Destinasi Lain</h2>
+      <div class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+
+        <div class="col mb-5">
+          <div class="card h-100">
+            <img class="card-img-top" src="Paket wisata Dieng Kawah Sikidang.jpeg" alt="Dieng" />
+            <div class="card-body p-4 text-center">
+              <h5 class="fw-bolder">Paket Wisata Dieng Kawah Sikidang</h5>
+              Rp 200.000 - Rp 1.000.000
+            </div>
+          </div>
+        </div>
+
+        <div class="col mb-5">
+          <div class="card h-100">
+            <div class="badge bg-dark text-white position-absolute" style="top: 0.5rem; right: 0.5rem">Diskon</div>
+            <img class="card-img-top" src="Paket Wisata Candi Borobudur.jpg" alt="Borobudur" />
+            <div class="card-body p-4 text-center">
+              <h5 class="fw-bolder">Paket Wisata Candi Borobudur</h5>
+              <span class="text-muted text-decoration-line-through">Rp 2.000.000</span>
+              Rp 1.500.000
+            </div>
+          </div>
+        </div>
+
+        <div class="col mb-5">
+          <div class="card h-100">
+            <img class="card-img-top" src="Paket Wisata Bromo.webp" alt="Bromo" />
+            <div class="card-body p-4 text-center">
+              <h5 class="fw-bolder">Paket Wisata Bromo</h5>
+              <span class="text-muted text-decoration-line-through">Rp 2.500.000</span>
+              Rp 2.000.000
+            </div>
+          </div>
+        </div>
+
+        <div class="col mb-5">
+          <div class="card h-100">
+            <img class="card-img-top" src="Pantai Pandawa Bali.jpg" alt="Pantai Pandawa" />
+            <div class="card-body p-4 text-center">
+              <h5 class="fw-bolder">Pantai Pandawa Bali</h5>
+              Rp 500.000
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5 bg-dark">
+    <div class="container"><p class="m-0 text-center text-white">Copyright &copy; Destinasi Wisata By Rahma 2025</p></div>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    
+    const formContainer = document.getElementById('formContainer');
+    const formPesanan = document.getElementById('formPesanan');
+    const produk = document.getElementById('produk');
+    const jumlah = document.getElementById('jumlah');
+    const btnPesan = document.getElementById('btnPesan');
+
+    const btnTampilForm = document.getElementById('btnTampilForm');
+    const btnTampilForm2 = document.getElementById('btnTampilForm2');
+
+    // Tombol untuk menampilkan form
+    [btnTampilForm, btnTampilForm2].forEach(btn => {
+      btn.addEventListener('click', () => {
+        formContainer.style.display = 'block';
+        window.scrollTo({ top: formContainer.offsetTop, behavior: 'smooth' });
+      });
+    });
+
+    // Validasi tombol Pesan
+    function cekValidasi() {
+      btnPesan.disabled = !(produk.value !== "" && jumlah.value >= 1);
+    }
+    produk.addEventListener('change', cekValidasi);
+    jumlah.addEventListener('input', cekValidasi);
+
+    // Event submit form
+    formPesanan.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert(`Terima kasih! Pesanan untuk ${produk.options[produk.selectedIndex].text} sebanyak ${jumlah.value} telah dikirim.`);
+      formPesanan.reset();
+      btnPesan.disabled = true;
+      formContainer.style.display = 'none';
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
